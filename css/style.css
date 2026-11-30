@@ -141,13 +141,6 @@ form{padding:20px}
 .right{gap:8px}.burger,.call{width:42px;height:42px}
 }
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
-.tel>svg{display:none}
-@media (max-width:900px),(hover:none) and (pointer:coarse){
-.call{width:46px;padding:0}.call span{display:none}
-.tel .num{display:none}
-a.tel[href]{display:inline-flex;align-items:center;justify-content:center;width:48px;height:48px;border-radius:50%;background:#005EFF;color:#fff!important;margin-top:6px}
-.tel>svg{display:block;width:22px;height:22px;fill:currentColor}
-}
 .hint{margin:-6px 0 0;font-size:.8rem;color:#4A5080}
 form label.agree{display:flex;gap:10px;align-items:flex-start;font-weight:500;font-size:.72rem;line-height:1.4;cursor:pointer}
 form .agree input{width:18px;height:18px;flex:none;margin:1px 0 0;padding:0;accent-color:#005EFF}
@@ -163,3 +156,61 @@ footer{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))}
 .posts{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:22px}.posts a{color:inherit}
 .links{display:flex;flex-wrap:wrap;gap:10px;padding:0;list-style:none}.links a{display:inline-block;border:1.5px solid currentColor;border-radius:44px;padding:8px 16px;color:inherit;text-decoration:none}
 .card h3 a{color:inherit}
+
+.grid>.card:last-child:nth-child(3n+1){grid-column:1/-1;flex-direction:row}
+.grid>.card:last-child:nth-child(3n+1) img{width:42%;aspect-ratio:auto;height:100%}
+@media (max-width:900px){.grid>.card:last-child:nth-child(odd){grid-column:1/-1;flex-direction:row}.grid>.card:last-child:nth-child(odd) img{width:42%;aspect-ratio:auto;height:100%}}
+@media (max-width:560px){.grid>.card:last-child:nth-child(odd){grid-column:auto;flex-direction:column}.grid>.card:last-child:nth-child(odd) img{width:100%;aspect-ratio:16/10;height:auto}}
+
+.quiz{margin:20px 0 8px;padding:24px;border:1.5px solid var(--line);border-radius:20px;background:var(--bg2)}
+.quiz fieldset{border:0;margin:0;padding:0;min-width:0}
+.quiz legend{padding:0;margin:0 0 14px;font-weight:800;font-size:1.3rem;line-height:1.25;color:var(--navy)}
+.quiz legend:focus{outline:none}
+.qprog{margin:0 0 6px;color:var(--muted);font-size:.95rem}
+.qopts{display:grid;gap:10px}
+.qo{min-height:52px;padding:12px 18px;text-align:left;font:inherit;font-weight:700;color:var(--text);background:var(--card);border:1.5px solid var(--line);border-radius:14px;cursor:pointer;transition:border-color .2s}
+.qo:hover{border-color:var(--blue)}
+.qback,.qre{min-height:44px;padding:10px 0;font:inherit;font-weight:700;color:var(--navy);text-decoration:underline;background:none;border:0;cursor:pointer}
+.qback{margin-top:8px}
+.qres h3{margin-bottom:12px}
+.qres h3:focus{outline:none}
+.qsum{margin:0 0 12px;padding-left:20px}
+.qact{display:flex;flex-wrap:wrap;gap:12px;align-items:center;margin-top:18px}
+@media (max-width:560px){.quiz{padding:18px}.qact .btn{width:100%}}
+
+/* contact */
+.cgrid{align-items:start;gap:56px}
+.cinfo{display:block}
+.cinfo h2{margin-bottom:14px}
+.cinfo .cl{max-width:28em;margin-bottom:32px;color:#CFDCFF}
+.cdet{list-style:none;margin:0;padding:0;border-top:1px solid rgba(255,255,255,.18)}
+.cdet li{padding:18px 0;border-bottom:1px solid rgba(255,255,255,.18)}
+.cdet a,.cdet strong{display:block;margin-top:2px;font-size:1.25rem;font-weight:700;text-decoration:none;overflow-wrap:anywhere}
+.cdet a.cphone{font-size:clamp(1.7rem,3.4vw,2.3rem);font-weight:800;letter-spacing:-.01em}
+textarea{min-height:84px}
+form .btn{justify-self:stretch;width:100%}
+@media (max-width:900px){.cgrid{gap:36px}}
+@media (max-width:560px){form .row{grid-template-columns:1fr}}
+/* footer */
+.ft .about-f p{margin-bottom:0}
+select{text-overflow:ellipsis;padding-right:10px}
+@media (max-width:560px){form{padding:18px 16px}}
+
+/* polish */
+.card h3 a,.posts h3 a{text-decoration:none}
+.card h3 a:hover,.posts h3 a:hover{text-decoration:underline}
+.grid>.card:last-child:nth-child(3n+1) div{display:flex;flex-direction:column;justify-content:center;padding:32px 36px}
+@media (max-width:900px){.grid>.card:last-child:nth-child(odd) div{display:flex;flex-direction:column;justify-content:center}}
+@media (max-width:560px){.grid>.card:last-child:nth-child(odd) div{display:block;padding:22px 24px 26px}}
+#galeria{padding-bottom:0}
+.posts img{margin-bottom:14px}
+.posts p{margin:0}.posts h3{margin:4px 0 8px}
+
+/* service & article pages */
+.doc h1{margin-bottom:16px}
+.doc img{margin:24px 0 8px}
+.doc h2+p{margin-top:8px}
+.doc ul{margin:10px 0 0}
+.doc .quiz{margin:20px 0 28px}
+.doc p:has(>.btn){margin-top:28px}
+.qprog{margin:0 0 10px}
